@@ -1,5 +1,7 @@
 # Pagos agénticos para recaudación: mapa de fuentes
 
+> **En construcción.** Este mapa se sigue ampliando y acompaña un trabajo que todavía estoy escribiendo. Si ves un error o falta una fuente, avisame.
+
 Normas, datos, estándares y antecedentes públicos para pensar cómo un agente de IA podría pagar facturas e impuestos sobre las transferencias inmediatas de Argentina (Transferencias 3.0), con la mirada puesta en quien cobra. Sirve también para leer el caso de Pix en Brasil.
 
 Mantenido por Juan Daguerre. Las contribuciones son bienvenidas, vengan de quien vengan: ver [Cómo contribuir](CONTRIBUTING.md).
